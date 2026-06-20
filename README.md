@@ -1,8 +1,10 @@
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+author - not shreyas but just using this for practicing 
+#
 
-## Available Scripts
+# Available Scripts
 
-In the project directory, you can run:
+CHANGES ARE NOT BEING MADE WYYYYIn the project directory, you can run:
 
 ### `npm start`
 
